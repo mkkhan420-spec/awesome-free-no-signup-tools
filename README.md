@@ -50,6 +50,7 @@ Entries marked ⭐ are our own tools (Alternative Kits). The rest are independen
 - [Can I Use](https://caniuse.com/) - Shows up-to-date browser support tables for front-end web technologies.
 - [DevDocs](https://devdocs.io/) - Searches documentation for over 100 programming languages and tools in one web app.
 - [Carbon](https://carbon.now.sh/) - Creates and shares images of source code.
+- [BestJSON](https://bestjson.com/) - Formats, validates and compares JSON locally in the browser without signup.
 
 ## Privacy & Security
 
