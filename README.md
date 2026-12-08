@@ -41,6 +41,7 @@ Entries marked ⭐ are our own tools (Alternative Kits). The rest are independen
 - [Calculator.net](https://www.calculator.net/) - Offers free online calculators for math, finance, fitness and science.
 - [Online Stopwatch](https://www.online-stopwatch.com/) - Runs a free online stopwatch and countdown in the browser.
 - [Every Time Zone](https://everytimezone.com/) - Compares time zones and finds meeting times with a visual converter.
+- [DeedArc Bridging Finance Calculator](https://deedarc.com/quote/) - Estimates property bridging loan costs, net proceeds and any repayment gap for UK limited companies.
 
 ## Dev Tools
 
