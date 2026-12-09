@@ -10,6 +10,7 @@ Entries marked ⭐ are our own tools (Alternative Kits). The rest are independen
 - [Italic Text Generator ⭐](https://alternativekits.com/tools/italic-text-generator/) - Converts plain text into italic Unicode styles to copy and paste into bios, posts and comments, free with no signup.
 - [LingoJam Fancy Text Generator](https://lingojam.com/FancyTextGenerator) - Converts normal text into fancy text with an online translator to copy and paste.
 - [YayText](https://yaytext.com/) - Generates Unicode text styles to copy and paste into Facebook, Twitter and other sites.
+- [Text Tool Shed](https://texttoolshed.com/) - Check draft length and readability, compare two versions and convert text styles without signing up.
 - [Diff Checker](https://www.diffchecker.com/) - Compares text, files and code to find differences online for free.
 - [CopyPasteCharacter](https://www.copypastecharacter.com/) - Lets you copy the hidden characters from computer typefaces.
 - [LanguageTool](https://languagetool.org/) - Checks grammar, punctuation and spelling in over 30 languages.
