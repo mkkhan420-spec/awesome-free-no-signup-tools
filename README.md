@@ -22,6 +22,7 @@ Entries marked ⭐ are our own tools (Alternative Kits). The rest are independen
 - [Photopea](https://www.photopea.com/) - Edits photos in the browser with effects, filters, text, cropping and resizing for free.
 - [Squoosh](https://squoosh.app/) - Compresses and compares images with different codecs in the browser.
 - [iLoveIMG](https://www.iloveimg.com/) - Modifies images in seconds for free with cropping, resizing, compression and conversion.
+- [Photo Tool Shed HEIC to JPG](https://phototoolshed.com/heic-to-jpg/) - Convert iPhone HEIC photos to JPG without uploading the files.
 
 ## Converters
 
