@@ -69,3 +69,4 @@ Entries marked ⭐ are our own tools (Alternative Kits). The rest are independen
 - [Is It Down Right Now](https://www.isitdownrightnow.com/) - Checks whether a website is down for everyone or just for you.
 - [TinyURL](https://tinyurl.com/) - Shortens long URLs into short links, with branded links and analytics.
 - [Wayback Machine](https://web.archive.org/) - Archives web pages and lets you browse old versions of them for free.
+- [Device Tool Shed Keyboard Test](https://devicetoolshed.com/keyboard-test/) - See which key presses register on a live keyboard layout.
