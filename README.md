@@ -41,6 +41,7 @@ Entries marked ⭐ are our own tools (Alternative Kits). The rest are independen
 - [Calculator.net](https://www.calculator.net/) - Offers free online calculators for math, finance, fitness and science.
 - [Online Stopwatch](https://www.online-stopwatch.com/) - Runs a free online stopwatch and countdown in the browser.
 - [Every Time Zone](https://everytimezone.com/) - Compares time zones and finds meeting times with a visual converter.
+- [Doc Tool Shed](https://doctoolshed.com/) - Fills document templates for invoices, receipts, and agreements in the browser and exports Word or PDF.
 
 ## Dev Tools
 
