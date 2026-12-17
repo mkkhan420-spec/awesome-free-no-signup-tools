@@ -22,6 +22,7 @@ Entries marked ⭐ are our own tools (Alternative Kits). The rest are independen
 - [Photopea](https://www.photopea.com/) - Edits photos in the browser with effects, filters, text, cropping and resizing for free.
 - [Squoosh](https://squoosh.app/) - Compresses and compares images with different codecs in the browser.
 - [iLoveIMG](https://www.iloveimg.com/) - Modifies images in seconds for free with cropping, resizing, compression and conversion.
+- [PixelArtHive](https://pixelarthive.com/) - Converts images to a chosen pixel grid and upscales sprites in the browser without requiring an account.
 
 ## Converters
 
