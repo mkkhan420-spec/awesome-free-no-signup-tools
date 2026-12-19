@@ -41,6 +41,7 @@ Entries marked ⭐ are our own tools (Alternative Kits). The rest are independen
 - [Calculator.net](https://www.calculator.net/) - Offers free online calculators for math, finance, fitness and science.
 - [Online Stopwatch](https://www.online-stopwatch.com/) - Runs a free online stopwatch and countdown in the browser.
 - [Every Time Zone](https://everytimezone.com/) - Compares time zones and finds meeting times with a visual converter.
+- [Japanese Tea Brew Calculator](https://www.prefecturestea.com/japanese-tea-brew-calculator) - Calculates water temperature, leaf-to-water ratios, and multi-steep timers for 21 Japanese tea styles in the browser with no signup.
 
 ## Dev Tools
 
