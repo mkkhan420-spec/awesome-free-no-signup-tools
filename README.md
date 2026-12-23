@@ -31,6 +31,7 @@ Entries marked ⭐ are our own tools (Alternative Kits). The rest are independen
 - [iLovePDF](https://www.ilovepdf.com/) - Works with PDF files online for free with merging, splitting, compression, office to PDF and PDF to JPG.
 - [Online-Convert](https://www.online-convert.com/) - Converts images, video, documents, audio and more to other formats for free.
 - [Zamzar](https://www.zamzar.com/) - Converts video, audio, images and ebooks online for free with no download or account required.
+- [CarveRelief Lithophane Maker](https://carverelief.com/tools/lithophane-maker) - Converts a photo into a flat or curved lithophane STL for 3D printing in the browser.
 
 ## Productivity
 
