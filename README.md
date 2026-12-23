@@ -22,6 +22,7 @@ Entries marked ⭐ are our own tools (Alternative Kits). The rest are independen
 - [Photopea](https://www.photopea.com/) - Edits photos in the browser with effects, filters, text, cropping and resizing for free.
 - [Squoosh](https://squoosh.app/) - Compresses and compares images with different codecs in the browser.
 - [iLoveIMG](https://www.iloveimg.com/) - Modifies images in seconds for free with cropping, resizing, compression and conversion.
+- [Pixmint](https://pixmint.ai/text-to-image) - Generates downloadable 1K images from text without an account, subject to daily free usage limits.
 
 ## Converters
 
