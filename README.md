@@ -14,6 +14,7 @@ Entries marked ⭐ are our own tools (Alternative Kits). The rest are independen
 - [CopyPasteCharacter](https://www.copypastecharacter.com/) - Lets you copy the hidden characters from computer typefaces.
 - [LanguageTool](https://languagetool.org/) - Checks grammar, punctuation and spelling in over 30 languages.
 - [DeepL Translate](https://www.deepl.com/translator) - Translates texts and full document files instantly.
+- [Online Ctrl+H](https://ctrlh.pages.dev/) - Finds and replaces text in the browser with regex, match case, whole word and per-line options, with no signup.
 
 ## Images
 
