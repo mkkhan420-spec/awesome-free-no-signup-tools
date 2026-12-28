@@ -42,6 +42,8 @@ Entries marked ⭐ are our own tools (Alternative Kits). The rest are independen
 - [Online Stopwatch](https://www.online-stopwatch.com/) - Runs a free online stopwatch and countdown in the browser.
 - [Every Time Zone](https://everytimezone.com/) - Compares time zones and finds meeting times with a visual converter.
 
+- [Gravel Calculator](https://gravel-calculator-six.vercel.app/) - Calculates tons, cubic yards and bags of gravel for a driveway, path or patio from area and depth.
+
 ## Dev Tools
 
 - [JSON Formatter](https://jsonformatter.org/) - Formats and validates JSON data, and converts JSON to XML and CSV.
