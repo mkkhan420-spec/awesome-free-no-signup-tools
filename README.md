@@ -22,6 +22,7 @@ Entries marked ⭐ are our own tools (Alternative Kits). The rest are independen
 - [Photopea](https://www.photopea.com/) - Edits photos in the browser with effects, filters, text, cropping and resizing for free.
 - [Squoosh](https://squoosh.app/) - Compresses and compares images with different codecs in the browser.
 - [iLoveIMG](https://www.iloveimg.com/) - Modifies images in seconds for free with cropping, resizing, compression and conversion.
+- [Name Art Generator](https://tools.swandrift.com/name-art) - Turns a name into a printable 8x10 poster in the browser with six styles and palettes, no signup, no upload.
 
 ## Converters
 
